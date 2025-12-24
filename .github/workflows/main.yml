@@ -1,5 +1,5 @@
 name: Demo-1
-on: workflow-dispatch
+on: workflow_dispatch
 jobs:
     This-is-my-First-job
         runs-on:ubuntu-latest
